@@ -8,10 +8,10 @@ tags: ["dessert", "baking"]
 ### Double Crust
 
 - 315g (2-1/2 cups) all-purpose flour, plus extra for rolling
-- 1 teaspoon table salt
-- 85g (6 tablespoons) unsalted butter, chilled and cubed
-- 130g (2/3 cup) vegetable shortening, chilled
-- About 120ml (1/2 cup) ice-cold water, as needed
+- 1 teaspoon salt
+- 1 teaspoon sugar
+- 227g (16 tablespoons / 2 sticks) unsalted butter, cold and cut into pieces
+- 60-120ml (1/4-1/2 cup) ice water, as needed
 
 ### Apple Filling
 
@@ -33,9 +33,9 @@ tags: ["dessert", "baking"]
 
 ### Double Crust
 
-1. Combine the flour and salt. Cut in the cold butter and shortening with a pastry cutter or two forks, leaving pea-sized pieces and a few larger pieces of fat.
-1. Stir in ice-cold water a tablespoon at a time, stopping when the dough forms large clumps. Bring it together on a floured surface with minimal handling. If it is crumbly, work in a little more water with damp fingers; if sticky, dust with a little flour.
-1. Divide the dough in half, flatten each half into a disc about 1 inch thick and wrap tightly. Refrigerate for at least 2 hours.
+1. Pulse the flour, salt and sugar together in a food processor. Add the cold butter and pulse until crumbly, with only a few pea-sized butter pieces remaining. Avoid overprocessing.
+1. Add 60ml (1/4 cup) ice water and pulse briefly. The dough should still look crumbly but hold together when squeezed. If needed, add more water a tablespoon at a time, up to another 60ml (1/4 cup), pulsing just enough to combine.
+1. Divide the dough in half and place each half on plastic wrap. Press into discs about 3/4 inch thick, wrap tightly and refrigerate until firm, at least 1 hour.
 
 ### Filling and Assembly
 
@@ -54,8 +54,9 @@ tags: ["dessert", "baking"]
 
 ## Notes
 
+- Pastry adapted from [Martha Stewart's basic pie dough](https://www.marthastewart.com/856573/basic-pie-dough-apple-pie). Without a food processor, combine the dry ingredients in a bowl and work in the butter with your fingers or a pastry blender until the pieces are pea-sized or smaller, then gently mix in the water.
 - Use a mixture of firm tart and sweet apples, such as 4 Granny Smith and 4 Honeycrisp.
 - A glass or metal pie dish is recommended for even baking. The bottom crust does not need blind baking.
 - Keep leftover pie covered at room temperature for up to 1 day or refrigerated for up to 5 days.
-- The dough can be refrigerated for up to 5 days or frozen for up to 3 months. Thaw frozen dough overnight in the fridge.
+- The dough can be refrigerated for up to 3 days or frozen for up to 3 months. Thaw frozen dough overnight in the fridge.
 - The baked pie can be frozen for up to 3 months. Thaw overnight in the fridge and bring to room temperature before serving.
